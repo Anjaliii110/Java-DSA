@@ -1,0 +1,48 @@
+name: Compile Java DSA Solutions
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+
+      - name: Compile all Java files
+        run: |
+          mapfile -t java_files < <(find . -type f -name "*.java" | sort)
+
+          if [ ${#java_files[@]} -eq 0 ]; then
+            echo "No .java files found yet. Skipping compilation."
+            exit 0
+          fi
+
+          failed=0
+          for file in "${java_files[@]}"; do
+            echo "Compiling $file..."
+            tmp_dir=$(mktemp -d)
+            if ! javac -d "$tmp_dir" "$file"; then
+              echo "::error file=$file::Compilation failed for $file"
+              failed=1
+            fi
+            rm -rf "$tmp_dir"
+          done
+
+          if [ "$failed" -ne 0 ]; then
+            echo "One or more Java files failed to compile."
+            exit 1
+          fi
+
+          echo "All ${#java_files[@]} Java file(s) compiled successfully."
