@@ -9,13 +9,13 @@ A structured collection of my **Data Structures & Algorithms** solutions in **Ja
 
 ---
 
-### 📂 Topic Index
+### 📁 Topic Index
 
 | Topic | Solved | Folder |
 | :--- | :---: | :--- |
-| Arrays | 0 | `01-Arrays` |
-| Strings | 0 | `02-Strings` |
-| Binary Search | 0 | `03-BinarySearch` |
+| Arrays | 6 | `01-Arrays` |
+| Strings | 1 | `02-Strings` |
+| Binary Search | 1 | `03-BinarySearch` |
 | Linked List | 0 | `04-LinkedList` |
 | Stack & Queue | 0 | `05-Stack-Queue` |
 | Recursion & Backtracking | 0 | `06-Recursion-Backtracking` |
@@ -41,10 +41,3 @@ refactor(dp): optimize GFG 0-1 Knapsack to O(W) space
 ```
 
 ---
-
-### ⚙️ Run Locally
-
-```bash
-javac 01-Arrays/LC_0001_TwoSum.java
-java -cp 01-Arrays LC_0001_TwoSum
-```
