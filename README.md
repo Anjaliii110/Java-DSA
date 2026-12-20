@@ -13,11 +13,11 @@ A structured collection of my **Data Structures & Algorithms** solutions in **Ja
 
 | Topic | Solved | Folder |
 | :--- | :---: | :--- |
-| Arrays | 6 | `01-Arrays` |
-| Strings | 1 | `02-Strings` |
-| Binary Search | 1 | `03-BinarySearch` |
-| Linked List | 0 | `04-LinkedList` |
-| Stack & Queue | 0 | `05-Stack-Queue` |
+| Arrays | 8 | `01-Arrays` |
+| Strings | 3 | `02-Strings` |
+| Binary Search | 3 | `03-BinarySearch` |
+| Linked List | 2 | `04-LinkedList` |
+| Stack & Queue | 2 | `05-Stack-Queue` |
 | Recursion & Backtracking | 0 | `06-Recursion-Backtracking` |
 | Trees & BST | 0 | `07-Trees` |
 | Heaps & Hashing | 0 | `08-Heaps-Hashing` |
@@ -34,10 +34,3 @@ A structured collection of my **Data Structures & Algorithms** solutions in **Ja
 ---
 
 ### 🚀 Commit Style
-
-```text
-feat(arrays): add LC 0001 Two Sum [O(n)]
-refactor(dp): optimize GFG 0-1 Knapsack to O(W) space
-```
-
----
